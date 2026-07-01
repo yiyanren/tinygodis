@@ -1,0 +1,8 @@
+coverage.*
+*.aof
+.idea/
+redis
+rotom
+bench/
+*.rdb
+output/
